@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HM NAIMUL AI TRADING BOT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#f7f1df;font-family:system-ui, sans-serif}
+header{padding:22px 18px;background:linear-gradient(135deg,#17130a,#080808);border-bottom:1px solid #9d7826}
+h1{margin:0;color:#e5bd55;font-size:21px}small,.muted{color:#b9ad91}.wrap{padding:16px;max-width:650px;margin:auto}
+.card{background:#151515;border:1px solid #72571f;border-radius:14px;padding:15px;margin:12px 0}
+label{display:block;color:#d9bd75;margin:8px 0 5px}select,button{width:100%;padding:13px;border-radius:9px;border:1px solid #9d7826;background:#201b10;color:#fff;font-size:16px}
+button{background:#c69a36;color:#17120a;font-weight:700;margin-top:12px}
+.signal{font-size:24px;text-align:center;color:#e4bd5b;font-weight:800;padding:12px}
+.note{font-size:13px;line-height:1.5;color:#c7bda6}.tag{display:inline-block;border:1px solid #98752d;border-radius:20px;padding:4px 9px;color:#e5bd55;font-size:12px}
+footer{text-align:center;color:#9c8d6d;font-size:12px;padding:20px}
+</style></head><body>
+<header><h1>👑 HM NAIMUL AI TRADING BOT</h1><small>বাংলা • কালো ও গোল্ডেন • OTC + Normal</small></header>
+<main class="wrap">
+<div class="card"><span class="tag">সিগন্যাল বিশ্লেষক</span>
+<label for="market">মার্কেট ধরন</label><select id="market"><option>Normal Market</option><option>OTC Market</option></select>
+<label for="pair">ট্রেড পেয়ার</label><select id="pair"><option>EUR/USD</option><option>GBP/USD</option><option>USD/JPY</option><option>BTC/USDT</option><option>USD/BRL (OTC)</option></select>
+<label for="tf">টাইমফ্রেম</label><select id="tf"><option>১ মিনিট</option><option>৫ মিনিট</option><option>১৫ মিনিট</option></select>
+<div class="signal" id="signal">ডেটার অপেক্ষায়</div>
+<button onclick="analyze()">ডেমো বিশ্লেষণ চালান</button>
+<p class="note" id="detail">এখনো কোনো লাইভ ডেটা সংযুক্ত নেই। তাই এখানে লাইভ BUY/SELL সিগন্যাল দেখানো হচ্ছে না।</p>
+</div>
+<div class="card"><b style="color:#e5bd55">লাইভ ডেটা সংযোগ</b><p class="note">Normal Market-এর জন্য নির্ভরযোগ্য market-data provider/API key যুক্ত করতে হবে। Quotex OTC-এর নির্ভরযোগ্য অনুমোদিত feed না থাকলে OTC-কে লাইভ বলে দেখানো হবে না।</p><span class="tag">সংযোগ: এখনো সেটআপ হয়নি</span></div>
+<div class="card"><b style="color:#e5bd55">নিরাপত্তা</b><p class="note">এই অ্যাপ Quotex-এ লগইন করে না এবং স্বয়ংক্রিয় অর্ডার দেয় না। সিগন্যাল বা সূচক লাভের নিশ্চয়তা দেয় না। আগে ডেমোতে পরীক্ষা করুন।</p></div>
+</main><footer>HM NAIMUL ISLAM • Version 1.0 prototype</footer>
+<script>
+function analyze(){
+ document.getElementById('signal').textContent='লাইভ ডেটা নেই';
+ document.getElementById('detail').textContent='বিশ্লেষণ চালাতে প্রথমে নির্ভরযোগ্য ডেটা ফিড সংযুক্ত করতে হবে। কোনো অনুমানভিত্তিক BUY/SELL সিগন্যাল তৈরি করা হয়নি।';
+}
+</script></body></html>
